@@ -7,6 +7,7 @@ Dans le cadre de notre première année du cycle ingénieur, il nous est demand�
 ## a.	CONTEXTE
 
 Il nous est demandé pour ce projet d’implémenter l’algorithme Minimax avec élagage dans un jeu de type alignement de case plus précisément dans un jeu de TIC TAC TOE avec un plan d’ordre 12 donc le but est d’aligner 4 pions similaires quel que soit la position dans la Map. Comme illustre le schéma suivant :
+![](https://image.flaticon.com/icons/png/512/518/518272.png)
  
 
 ## b.	PROBLEMATIQUE
